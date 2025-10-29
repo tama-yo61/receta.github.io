@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Images Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <meta id="tarjeta">
+    <div class="receta-item">
+        <img src="cheescake.jpeg" alt="pastel" id="img-pastel" onclick="mostrarReceta('info-pastel')">
+
+        <div id="info-pastel" class="info-receta">
+            <div class="receta-contenido">
+                <div class="contendo-dividido">
+                    <div class="receta-texto">
+                        <h1>Pay de queso</h1>
+                        <h2>Ingredientes</h2>
+                        <ul>
+                            <li>1 queso philadelphia</li>
+                            <li>1 lata de leche condensada</li>
+                            <li>1/2 lata de leche evaporada</li>
+                            <li>1 cucharadita de vainilla</li>
+                        </ul>
+                        <h2>Procedimiento</h2>
+                        <p>
+                            Se ponen todos los ingredientes en la licuadora y se vacian sobre la tartaleta.
+                            Se mete a hornear con el horno recien prendido a los grados correspondientes, por 45 minutos
+                            o hasta que se vea la superficie con un dorado ligero y que al moverse la consistencia sea firme.
+                        </p>
+                    </div>
+                    <div class="receta-imagen">
+                        <img src="cheescake.jpeg">
+                    </div>
+                </div>
+                <button class="button-cerrar" onclick="cerrarReceta('info-pastel')">Cerrar Receta</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="java.js"></script>
+</body>
+</html>
